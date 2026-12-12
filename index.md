@@ -8,7 +8,8 @@ layout: default
 - [Google Scholar](https://scholar.google.com/citations?user=3MKaiOcAAAAJ&hl) [Monash Website](https://research.monash.edu/en/persons/leo-bao)
 
 ## Employment
-- Senior Lecturer, Department of Banking and Finance, Monash University, 2023-
+- Senior Lecturer (with tenure), Department of Banking and Finance, Monash University, 2026-
+- Senior Lecturer, Department of Banking and Finance, Monash University, 2023-2026
 - Assistant Professor, Xiamen University, 2021-2023
 
 ## Education
@@ -21,7 +22,6 @@ layout: default
 - Bachelor of Finance, Shandong University, 2010-2014
 
 ## Working papers
-- Does Fintech Adoption Lead to Skill Erosion?, joint with Fangyu Zhao, Jialiang Zhu. R&R 
 - Algorithmic Advice in Markets with Complex Goods, joint with Kenan Kalayci, Ruize Sun.
 - Blockchain-Mediated Information Sharing, joint with Lata Gangadharan, Evgeny Lyandres, Ruize Sun.
 - Noisy Truth Beats Precise Lies, joint with Evgeny Lyandres, Ruize Sun.
@@ -30,6 +30,7 @@ layout: default
 
 
 ## Publications
+- [Does Fintech Adoption Lead to Skill Erosion? Evidence from Millions of Supermarket Transactions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5177959), joint with Fangyu Zhao, Jialiang Zhu. <i>Review of Finance</i>, 2027+.
 - [Gender differences in reactions to loan collection mechanisms: A large-scale natural field experiment](https://doi.org/10.1016/j.jfi.2025.101184), joint with Difang Huang. <i>Journal of Financial Intermediation</i>, 2026.
 - [Can Artificial Intelligence Improve Gender Equality? Evidence from a Natural Experiment](https://doi.org/10.1287/mnsc.2022.02787), joint with Difang Huang, Chen Lin. <i>Management Science</i>, 2026.
 - [Risk preference elicitation in finance: Survey vs. experiment](https://doi.org/10.1016/j.socec.2026.102565), joint with Fadong Chen, Jiatong Han. <i>Journal of Behavioral and Experimental Economics</i>, 2026.
