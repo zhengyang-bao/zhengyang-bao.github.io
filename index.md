@@ -26,7 +26,7 @@ layout: default
 - Blockchain-Mediated Information Sharing, joint with Lata Gangadharan, Evgeny Lyandres, Ruize Sun.
 - Noisy Truth Beats Precise Lies, joint with Evgeny Lyandres, Ruize Sun.
 - I Will Pay Later, joint with Difang Huang, Ruize Sun, Xueting Wang.
-- ToU and clean technology adoption, joint with Jianyu Fang, Haiqiang Chen.
+- ToU and clean technology adoption, joint with Haiqiang Chen, Jianyu Fang.
 
 
 
